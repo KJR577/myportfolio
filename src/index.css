@@ -1,0 +1,357 @@
+html,body{
+  background-color:#faf9f7;
+  margin: 0px;
+  padding: 0px;
+  height: 17cm;
+}
+div h3{
+  font-size: 0.6cm;
+  display: block;
+  color: white;
+  position:relative;
+  left:2cm;
+  margin-left: 0.5cm;
+  margin-top: 1cm;
+}
+#divheader{
+  width: 100vw;
+  height: 2cm;
+  background-color: lch(84.43% 35.48 212.02);
+  position: relative;
+  bottom: 5cm;
+}
+#welcome{
+  font-size: 1.5cm;
+  color: rgb(15, 65, 139);
+  position: absolute;
+  left: 8cm;
+  top: 0.5cm;
+}
+#divfooter{
+  width: 100vw;
+  height: 1cm;
+  background-color: lch(84.43% 35.48 212.02);
+  position: relative;
+  top: 12cm;
+  margin-top: 2cm;
+}
+#divnav{
+
+  width: 8cm;
+  height: 17cm;
+  padding-top: 2cm;
+  padding-bottom: 3cm;
+  margin-bottom: 5cm;
+  position: absolute;
+  display: fixed;
+  left: -0.5cm;
+  background-color: #0C447C;
+  margin-top: -10px;
+}
+#modules{
+  width: 100%;
+  height: 100%;
+  margin-top: 3cm;
+  
+}
+#filename{
+  width: 2cm;
+  height: 2cm;
+  border-radius: 2cm;
+  position: absolute;
+  left: 1cm;
+  top:2cm;
+}
+#pname{
+  font-size: 0.5cm;
+  color: white;
+  position: absolute;
+  left: 3.3cm;
+  top: 2cm;
+}
+#pprof{
+  font-size: 0.4cm;
+  color: white;
+  position: absolute;
+  left: 3.3cm;
+  top: 3.2cm;
+}
+#homedivn{
+  width: 2cm;
+  height: 1.5cm;
+  background-color: rgba(25,25,25,0);
+  border-radius: 0.5cm;
+  display: inline-block;
+  position: absolute;
+  backdrop-filter: blur(1cm);
+  -webkit-backdrop-filter: blur(1cm);
+  left: 0.6cm;
+  top:5.6cm;
+
+}
+#homeimgn{
+  width: 1cm;
+  height: 1cm;
+  position: relative;
+  left: 0.5cm;
+  top: 0.25cm;
+}
+#aboutdivn{
+  width: 2cm;
+  height: 1.5cm;
+  background-color:rgba(25,25,25,0);
+  border-radius: 0.5cm;
+  display: inline-block;
+  position: absolute;
+  backdrop-filter: blur(1cm);
+  -webkit-backdrop-filter: blur(1cm);
+  left: 0.6cm;
+  top:7.3cm;
+}
+#aboutimgn{
+  width: 1cm;
+  height: 1cm;
+  position: relative;
+  left: 0.5cm;
+  top: 0.25cm;
+}
+#skillsdivn{
+  width: 2cm;
+  height: 1.5cm;
+  background-color: rgba(25,25,25,0);
+  border-radius: 0.5cm;
+  display: inline-block;
+  position: absolute;
+  backdrop-filter: blur(1cm);
+  -webkit-backdrop-filter: blur(1cm);
+  left: 0.6cm;
+  top:9cm;
+
+}
+#skillsimgn{
+  width: 1cm;
+  height: 1cm;
+  position: relative;
+  left: 0.5cm;
+  top: 0.25cm;
+}
+#projectsdivn{
+  width: 2cm;
+  height: 1.5cm;
+  background-color: rgba(25,25,25,0);
+  border-radius: 0.5cm;
+  display: inline-block;
+  position: absolute;
+  backdrop-filter: blur(1cm);
+  -webkit-backdrop-filter: blur(1cm);
+  left: 0.6cm;
+  top:10.7cm;
+
+}
+#projectsimgn{
+  width: 1cm;
+  height: 1cm;
+  position: relative;
+  left: 0.5cm;
+  top: 0.25cm;
+}
+#educationdivn{
+  width: 2cm;
+  height: 1.5cm;
+  background-color: rgba(25,25,25,0);
+  border-radius: 0.5cm;
+  display: inline-block;
+  position: absolute;
+  backdrop-filter: blur(1cm);
+  -webkit-backdrop-filter: blur(1cm);
+  left: 0.6cm;
+  top:12.5cm;
+}
+#educationimgn{
+  width: 1cm;
+  height: 1cm;
+  position: relative;
+  left: 0.5cm;
+  top: 0.25cm;
+}
+#contactdivn{
+  width: 2cm;
+  height: 1.5cm;
+  background-color: rgba(25,25,25,0);
+  border-radius: 0.5cm;
+  display: inline-block;
+  position: absolute;
+  backdrop-filter: blur(1cm);
+  -webkit-backdrop-filter: blur(1cm);
+  left: 0.7cm;
+  top:14.2cm;
+}
+#contactimgn{
+  width: 1cm;
+  height: 1cm;
+  position: relative;
+  left: 0.5cm;
+  top: 0.25cm;
+}
+#divmaind{
+  width: 100vw;
+  height: cover;
+  position: absolute;
+  top: 4cm;
+}
+#imgpro{
+  width: 13cm;
+  height: 12.5cm;
+  border-radius: 4cm;
+  position: absolute;
+  left:30cm;
+  border-color: aqua;
+  border-width: 0.1cm;
+  border-style: solid;
+}
+#name{
+  font-size: 2cm;
+  position: relative;
+}
+#profe{
+  font-size: 1.5cm;
+  position: absolute;
+  left: 4cm;
+}
+#divname{
+  position: absolute;
+  left: 1cm;
+  top: 2cm;
+}
+#arrow{
+  width: 3cm;
+  height: 3cm;
+  position: absolute;
+  left: 23cm;
+  top: 12cm;
+  border-color: black;
+  border-width: 0.1cm;
+  border-style: solid;
+  border-radius: 2cm;
+  background-color: aqua;
+}
+#homediv{
+  width: auto;
+  height: auto;
+  position: absolute;
+  display: fixed;
+  left:10cm;
+  bottom: 10cm;
+}
+#greate{
+  font-size: 1.5cm;
+  color: black;
+  position: relative;
+  top:2cm;
+}
+#prof{
+  font-size: 0.7cm;
+  color: black;
+  position: relative;
+  bottom: 1cm;  
+  right: 2cm;
+}
+#profdiv{
+  width: 15cm;
+  height: auto;
+  border-radius: 0.5cm;
+  display: inline-block;
+  position: absolute;
+  left: 2cm;
+  top: 8cm;
+}
+#name{
+  font-size: 2cm;
+  color: rgb(228, 214, 15);
+  position: relative;
+  top:0.5cm;
+}
+#profimg{
+  width: 15cm;
+  height: 16cm;
+  position: absolute;
+  left:19cm;
+  bottom: 1cm;
+  top: 0.5cm;
+}
+#btn1{
+  width: 6cm;
+  height: 1.5cm;
+  position: absolute;
+  top: 14cm;
+  color: black;
+  font-size: 0.6cm;
+  background-color: gold;
+  border-radius: 0.2cm;
+}
+#btn1:hover{
+  background-color: rgb(255, 230, 0);
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+#btn2{
+  width: 6cm;
+  height: 1.5cm;
+  position: absolute;
+  left: 6.5cm;
+  top: 14cm;
+  color: black;
+  font-size: 0.6cm;
+  background-color: rgb(163, 183, 190);
+  border-color: rgb(156, 146, 146);
+  border-width: 0.1cm;
+  border-style: solid;
+  border-radius: 0.2cm;
+}
+#btn2:hover{
+  background-color: rgb(111, 200, 223);
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+#contactbut{
+  width: 0.8cm;
+  height: 0.8cm;
+  position: absolute;
+  left: 4.8cm;
+  bottom: 0.3cm;
+}
+#frontendbut div:hover{
+  background-color: #71bde0;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+#project1:hover{
+  background-color: #71bde0;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+#project1 button:hover{
+  background-color: #820a86;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+#project2:hover{
+  background-color: #1bd333;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+#project2 button:hover{
+  background-color: #820a86;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+#butall:hover{
+  background-color: rgb(255, 230, 0);
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
+#hov:hover{
+  background-color: rgb(126, 114, 126);
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
