@@ -10,7 +10,7 @@ function Home() {
   return (
     <>
     <Navbar />
-    <div id='divhome'>
+    <div id='divhome' style={{paddingTop:'2cm',backgroundColor:'#F1EFE8',height:'19.7cm',width:'100vw'}}>
         <div id='homediv'>
         <h1 id='greate'>Hi, I'm </h1>
         <h1 id='name'>J. Kenvin Jose Roys</h1>

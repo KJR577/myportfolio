@@ -2,7 +2,8 @@ html,body{
   background-color:#faf9f7;
   margin: 0px;
   padding: 0px;
-  height: 17cm;
+  height: 100vh;
+  width: 100vw;
 }
 div h3{
   font-size: 0.6cm;
@@ -21,10 +22,10 @@ div h3{
   bottom: 5cm;
 }
 #welcome{
-  font-size: 1.5cm;
+  font-size: 1.2cm;
   color: rgb(15, 65, 139);
   position: absolute;
-  left: 8cm;
+  left: 3cm;
   top: 0.5cm;
 }
 #divfooter{
@@ -32,12 +33,11 @@ div h3{
   height: 1cm;
   background-color: lch(84.43% 35.48 212.02);
   position: relative;
-  top: 12cm;
-  margin-top: 2cm;
+  top: 10cm;
 }
 #divnav{
 
-  width: 8cm;
+  width: 6.5cm;
   height: 17cm;
   padding-top: 2cm;
   padding-bottom: 3cm;
@@ -52,33 +52,41 @@ div h3{
   width: 100%;
   height: 100%;
   margin-top: 3cm;
-  
+}
+#modules h3{
+  font-size: 0.5cm;
+  display: block;
+  color: white;
+  position:relative;
+  left:2cm;
+  margin-left: 0.5cm;
+  margin-top: 1cm;
 }
 #filename{
-  width: 2cm;
-  height: 2cm;
+  width: 1.5cm;
+  height: 1.5cm;
   border-radius: 2cm;
   position: absolute;
   left: 1cm;
   top:2cm;
 }
 #pname{
-  font-size: 0.5cm;
-  color: white;
-  position: absolute;
-  left: 3.3cm;
-  top: 2cm;
-}
-#pprof{
   font-size: 0.4cm;
   color: white;
   position: absolute;
-  left: 3.3cm;
-  top: 3.2cm;
+  left: 3cm;
+  top: 2cm;
+}
+#pprof{
+  font-size: 0.3cm;
+  color: white;
+  position: absolute;
+  left: 3cm;
+  top: 2.8cm;
 }
 #homedivn{
-  width: 2cm;
-  height: 1.5cm;
+  width: 1.5cm;
+  height: 1cm;
   background-color: rgba(25,25,25,0);
   border-radius: 0.5cm;
   display: inline-block;
@@ -90,15 +98,15 @@ div h3{
 
 }
 #homeimgn{
-  width: 1cm;
-  height: 1cm;
+  width: 0.8cm;
+  height: 0.8cm;
   position: relative;
   left: 0.5cm;
   top: 0.25cm;
 }
 #aboutdivn{
-  width: 2cm;
-  height: 1.5cm;
+  width: 1.5cm;
+  height: 1cm;
   background-color:rgba(25,25,25,0);
   border-radius: 0.5cm;
   display: inline-block;
@@ -109,15 +117,15 @@ div h3{
   top:7.3cm;
 }
 #aboutimgn{
-  width: 1cm;
-  height: 1cm;
+  width: 0.8cm;
+  height: 0.8cm;
   position: relative;
   left: 0.5cm;
   top: 0.25cm;
 }
 #skillsdivn{
-  width: 2cm;
-  height: 1.5cm;
+  width: 1.5cm;
+  height: 1cm;
   background-color: rgba(25,25,25,0);
   border-radius: 0.5cm;
   display: inline-block;
@@ -125,19 +133,19 @@ div h3{
   backdrop-filter: blur(1cm);
   -webkit-backdrop-filter: blur(1cm);
   left: 0.6cm;
-  top:9cm;
+  top:8.9cm;
 
 }
 #skillsimgn{
-  width: 1cm;
-  height: 1cm;
+  width: 0.8cm;
+  height: 0.8cm;
   position: relative;
   left: 0.5cm;
   top: 0.25cm;
 }
 #projectsdivn{
-  width: 2cm;
-  height: 1.5cm;
+  width: 1.5cm;
+  height: 1cm;
   background-color: rgba(25,25,25,0);
   border-radius: 0.5cm;
   display: inline-block;
@@ -145,19 +153,19 @@ div h3{
   backdrop-filter: blur(1cm);
   -webkit-backdrop-filter: blur(1cm);
   left: 0.6cm;
-  top:10.7cm;
+  top:10.4cm;
 
 }
 #projectsimgn{
-  width: 1cm;
-  height: 1cm;
+  width: 0.8cm;
+  height: 0.8cm;
   position: relative;
   left: 0.5cm;
   top: 0.25cm;
 }
 #educationdivn{
-  width: 2cm;
-  height: 1.5cm;
+  width: 1.5cm;
+  height: 1cm;
   background-color: rgba(25,25,25,0);
   border-radius: 0.5cm;
   display: inline-block;
@@ -165,18 +173,18 @@ div h3{
   backdrop-filter: blur(1cm);
   -webkit-backdrop-filter: blur(1cm);
   left: 0.6cm;
-  top:12.5cm;
+  top:12.1cm;
 }
 #educationimgn{
-  width: 1cm;
-  height: 1cm;
+  width: 0.8cm;
+  height: 0.8cm;
   position: relative;
   left: 0.5cm;
   top: 0.25cm;
 }
 #contactdivn{
-  width: 2cm;
-  height: 1.5cm;
+  width: 1.5cm;
+  height: 1cm;
   background-color: rgba(25,25,25,0);
   border-radius: 0.5cm;
   display: inline-block;
@@ -184,18 +192,18 @@ div h3{
   backdrop-filter: blur(1cm);
   -webkit-backdrop-filter: blur(1cm);
   left: 0.7cm;
-  top:14.2cm;
+  top:13.7cm;
 }
 #contactimgn{
-  width: 1cm;
-  height: 1cm;
+  width: 0.8cm;
+  height: 0.8cm;
   position: relative;
   left: 0.5cm;
   top: 0.25cm;
 }
 #divmaind{
   width: 100vw;
-  height: cover;
+  height: 10cm;
   position: absolute;
   top: 4cm;
 }
@@ -204,19 +212,22 @@ div h3{
   height: 12.5cm;
   border-radius: 4cm;
   position: absolute;
-  left:30cm;
+  left:22cm;
+  top: -1cm;
   border-color: aqua;
   border-width: 0.1cm;
   border-style: solid;
 }
 #name{
-  font-size: 2cm;
+  font-size: 1.5cm;
   position: relative;
+  left: 0cm;
 }
 #profe{
-  font-size: 1.5cm;
+  font-size: 1.2cm;
   position: absolute;
-  left: 4cm;
+  left: 2cm;
+  bottom: -1cm;
 }
 #divname{
   position: absolute;
@@ -227,27 +238,31 @@ div h3{
   width: 3cm;
   height: 3cm;
   position: absolute;
-  left: 23cm;
-  top: 12cm;
+  left: 17cm;
+  top: 8.5cm;
   border-color: black;
   border-width: 0.1cm;
   border-style: solid;
   border-radius: 2cm;
   background-color: aqua;
 }
+#arrow:hover{
+ transform: scale(1.1);
+  transition: all 0.3s ease;
+}
 #homediv{
-  width: auto;
-  height: auto;
-  position: absolute;
-  display: fixed;
-  left:10cm;
-  bottom: 10cm;
+  width: 20cm;
+  height: 100vh;
+  position: relative;
+  left:9cm;
+  bottom: 0cm;
 }
 #greate{
-  font-size: 1.5cm;
+  font-size: 1.2cm;
   color: black;
   position: relative;
-  top:2cm;
+  left: -2cm;
+  top:0cm;
 }
 #prof{
   font-size: 0.7cm;
@@ -262,28 +277,30 @@ div h3{
   border-radius: 0.5cm;
   display: inline-block;
   position: absolute;
-  left: 2cm;
-  top: 8cm;
+  left: -0cm;
+  top: 6cm;
 }
 #name{
   font-size: 2cm;
   color: rgb(228, 214, 15);
   position: relative;
-  top:0.5cm;
+  top:-0.4cm;
 }
 #profimg{
-  width: 15cm;
+  width: 14cm;
   height: 16cm;
   position: absolute;
-  left:19cm;
+  left:13cm;
+  right: 0cm;
   bottom: 1cm;
-  top: 0.5cm;
+  top: -2cm;
 }
 #btn1{
   width: 6cm;
   height: 1.5cm;
   position: absolute;
-  top: 14cm;
+  top: 12cm;
+  left: -1cm;
   color: black;
   font-size: 0.6cm;
   background-color: gold;
@@ -299,7 +316,7 @@ div h3{
   height: 1.5cm;
   position: absolute;
   left: 6.5cm;
-  top: 14cm;
+  top: 12cm;
   color: black;
   font-size: 0.6cm;
   background-color: rgb(163, 183, 190);
